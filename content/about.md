@@ -71,7 +71,7 @@ timeline:
     title: The Mayor of St Albans’ official Christmas card
     note: Design chosen by the Mayor
 ---
-Designer and illustrator who crafts beautiful things by hand and engineers the tools to make more of them.
+Designer and illustrator who crafts worlds by hand and engineers the tools to make more of them.
 
 Seven years running my own illustration and greeting card business taught me the unglamorous half: print-ready files, pricing, stockists, shop shelves. A BA in Computer Animation and postgraduate study in Computer Science gave me the other: generative pattern systems, interactive apps, and experience directing films and leading game projects.
 

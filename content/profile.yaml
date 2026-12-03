@@ -6,13 +6,13 @@ status:
   open: true
 # Rough location only, never an address.
 location: London area
-positioning: I craft beautiful things by hand and engineer the tools to make more of them.
+positioning: I craft worlds by hand and engineer the tools to make more of them.
 roles:
   - Designer
   - Illustrator
   - Technical Artist
 # The site's default description for search engines and link previews.
-description: 'Georgia Sweeny: designer, illustrator and technical artist. I craft beautiful things by hand and engineer the tools to make more of them.'
+description: 'Georgia Sweeny: designer, illustrator and technical artist. I craft worlds by hand and engineer the tools to make more of them.'
 social:
   linkedin: https://www.linkedin.com/in/georgia-sweeny
   github: https://github.com/GeorgiaSweeny
