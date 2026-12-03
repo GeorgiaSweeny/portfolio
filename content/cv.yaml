@@ -41,7 +41,7 @@ experience:
 projects:
   - title: Pattinator
     project: pattinator
-    sub: MSc Dissertation
+    sub: Postgraduate Dissertation
     years: '2026'
     tools: React, React Flow, JavaScript (SVG and Canvas rendering)
     points:
@@ -90,10 +90,10 @@ projects:
     points:
       - Full pipeline from set design and lighting to an edit in Premiere Pro; screened at The Odyssey Cinema.
 education:
-  - qual: MSc Computer Science
+  - qual: Postgraduate Diploma in Engineering (Research)
     place: University of Bristol
     years: 2025–2026
-    note: Award pending
+    note: 'Distinction · Computer Science; dissertation: Pattinator'
   - qual: 'BA (Hons) Computer Animation: Art and Design'
     place: Bournemouth University
     years: 2021–2024

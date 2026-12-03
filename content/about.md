@@ -3,8 +3,8 @@
 facts:
   - value: 7 years
     label: running my own illustration and greeting card business
-  - value: MSc
-    label: Computer Science, University of Bristol, 2026
+  - value: PGDip
+    label: Computer Science (Distinction), University of Bristol, 2026
   - value: BA
     label: 'Computer Animation: Art and Design, Bournemouth University, 2024'
 # Skills: three groups, each ordered by relevance to target roles.
@@ -50,8 +50,8 @@ skills:
 # Experience and education, newest first, each with a short outcome note.
 timeline:
   - year: '2026'
-    title: MSc Computer Science, University of Bristol
-    note: Awaiting result
+    title: Postgraduate Diploma in Engineering (Research), University of Bristol
+    note: Distinction · Computer Science
   - year: '2025'
     title: Python for Everybody Specialization, University of Michigan (Coursera)
     note: Certificate awarded
@@ -73,6 +73,6 @@ timeline:
 ---
 Designer and illustrator who crafts beautiful things by hand and engineers the tools to make more of them.
 
-Seven years running my own illustration and greeting card business taught me the unglamorous half: print-ready files, pricing, stockists, shop shelves. A BA in Computer Animation and an MSc in Computer Science gave me the other: generative pattern systems, interactive apps, and experience directing films and leading game projects.
+Seven years running my own illustration and greeting card business taught me the unglamorous half: print-ready files, pricing, stockists, shop shelves. A BA in Computer Animation and postgraduate study in Computer Science gave me the other: generative pattern systems, interactive apps, and experience directing films and leading game projects.
 
 I care about work that holds up in use: images that tell the story in a single frame, and systems that make sense to the people they’re for.

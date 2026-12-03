@@ -233,7 +233,7 @@ html:not(.no-js) .feature.in .feature-text > :nth-child(2) { transition-delay: .
 html:not(.no-js) .feature.in .feature-text > :nth-child(4) { transition-delay: .18s; } html:not(.no-js) .feature.in .feature-text > :nth-child(5) { transition-delay: .24s; }
 @media (prefers-reduced-motion: reduce) { html:not(.no-js) .feature-text > * { opacity: 1; transform: none; transition: none; } }
 .all-projects { display: flex; justify-content: center; padding: 56px var(--pad) 0; }
-/* Headline facts at the foot of Home (7 years · MSc · BA), gold on the dark teal. */
+/* Headline facts at the foot of Home (7 years · PGDip · BA), gold on the dark teal. */
 .home-facts { padding: 72px var(--pad) 0; }
 .home-facts .wrap { display: flex; flex-direction: column; gap: 28px; }
 .home-facts .hf-row { display: flex; flex-wrap: wrap; gap: 28px; }
