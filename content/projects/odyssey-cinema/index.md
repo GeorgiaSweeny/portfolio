@@ -46,6 +46,6 @@ blocks:
       - src: stages.jpg
         video: stages.mp4
         alt: "The Odyssey Cinema piece built up stage by stage: first the projectors, film reels and collage, then the woman with her arm raised, then the inked details and the finished piece"
-        caption: "Four stages, start to finish"
+        caption: "Seven stages, start to finish"
         emphasis: key
 ---
