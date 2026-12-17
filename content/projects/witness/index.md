@@ -11,7 +11,7 @@ intro: A hand-drawn 2D short, made as my Art Foundation final project.
 cardImage: crow.jpg
 facts:
   role: 'Everything: story, design, animation and effects.'
-  tools: Adobe Photoshop for the frames, Premiere Pro for the edit.
+  tools: Pencil storyboards and Adobe Photoshop.
   outcome: A finished short with hand-drawn 2D effects and impact frames.
 links:
   - label: Visit my channel
