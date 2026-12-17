@@ -1,6 +1,5 @@
 ---
 title: "The Odyssey Cinema"
-draft: true
 layout: collection
 year: "2019"
 disciplines:

@@ -1,6 +1,5 @@
 ---
 title: "Foundation and University Projects"
-draft: true
 layout: collection
 year: "2020–2022"
 disciplines:

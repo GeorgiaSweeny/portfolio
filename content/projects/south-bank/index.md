@@ -1,6 +1,5 @@
 ---
 title: "South Bank"
-draft: true
 layout: collection
 year: "2020"
 disciplines:

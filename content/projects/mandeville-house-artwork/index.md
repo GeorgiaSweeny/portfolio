@@ -1,6 +1,5 @@
 ---
 title: "Mandeville House Artwork"
-draft: true
 layout: collection
 year: "2018–2021"
 disciplines:

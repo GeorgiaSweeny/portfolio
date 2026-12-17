@@ -1,6 +1,5 @@
 ---
 title: "Life Drawing"
-draft: true
 layout: collection
 year: "2020–2021"
 disciplines:

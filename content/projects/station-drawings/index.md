@@ -1,6 +1,5 @@
 ---
 title: Station Drawings
-draft: true
 layout: collection
 year: '2020'
 disciplines:
