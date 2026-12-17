@@ -12,7 +12,9 @@ intro: >-
   This A-level project began with the chaos and busyness of travel: the crowds, ticket barriers and public piano at St Pancras.
 
   Then came the 2020 lockdown. I could no longer go out to gather new material, so I changed direction and explored the sudden change from constant movement to stillness. As the stations emptied, so did my drawings. At St Albans City I left out detail in the figures and platforms, and used blocks of tone and a few lines to give a sense of emptiness.
-cardImage: st-pancras-roof.jpg
+cardImage: st-pancras-crowd.jpg
+showcase:
+  image: st-pancras-crowd.jpg
 facts:
   role: 'Every drawing and colour study.'
   tools: 'Pencil, ink and paint.'
@@ -22,16 +24,16 @@ blocks:
     section: sketch-to-final
     heading: St Pancras
     images:
-      - src: st-pancras-roof.jpg
-        alt: 'Pencil drawing of St Pancras station, its tall curved ribs sweeping overhead, with people at café tables and travellers with suitcases below'
-        caption: 'Under the curved roof, pencil'
-        emphasis: key
-      - src: st-pancras-piano.jpg
-        alt: 'Ink drawing of someone playing the public piano at St Pancras, with onlookers and suitcases around them'
-        caption: 'The public piano, ink'
       - src: st-pancras-crowd.jpg
         alt: 'Loose ink and wash drawing of a crowd moving towards the escalators at St Pancras'
         caption: 'Crowds at the escalators, ink and wash'
+        emphasis: key
+      - src: st-pancras-roof.jpg
+        alt: 'Pencil drawing of St Pancras station, its tall curved ribs sweeping overhead, with people at café tables and travellers with suitcases below'
+        caption: 'Under the curved roof, pencil'
+      - src: st-pancras-piano.jpg
+        alt: 'Ink drawing of someone playing the public piano at St Pancras, with onlookers and suitcases around them'
+        caption: 'The public piano, ink'
       - src: st-pancras-barriers-ink.jpg
         alt: 'Ink and wash drawing of a row of ticket barriers in heavy black, with a crowd behind them'
         caption: 'Ticket barriers, ink and wash'
