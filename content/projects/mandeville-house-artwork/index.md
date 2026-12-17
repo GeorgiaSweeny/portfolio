@@ -50,9 +50,12 @@ blocks:
     section: sketch-to-final
     heading: "The House Dragon"
     images:
+      - src: house-dragon-ideas.jpg
+        alt: "Sketchbook page of first ideas: dragons coiled around glass flasks, a winged dragon, knights’ helmets labelled Sir Mandeville and an oak leaf, with handwritten notes"
+        caption: "First ideas"
       - src: house-dragon-sketch.jpg
         alt: "Pencil sketch of the dragon coiled around a globe inside a drawn frame, with a note where a verse of the house hymn would go"
-        caption: "First sketch"
+        caption: "Developed sketch"
       - src: house-dragon-line-art.jpg
         alt: "Ink line art of the dragon, the globe and the mortarboard before colour"
         caption: "Line art"

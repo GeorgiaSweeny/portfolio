@@ -7,7 +7,7 @@ disciplines:
   - personal-work
 order: 22
 role: "Artist"
-outcome: "A large mixed-media piece and a set of paintings on 100 years of the Odyssey Cinema in St Albans."
+outcome: "A large mixed-media piece, with earlier ink paintings, on 100 years of the Odyssey Cinema in St Albans."
 intro: >-
   The Odyssey Cinema in St Albans is a very special place to me, so I made its 100-year history the subject of this A-level project.
 
@@ -16,7 +16,7 @@ cardImage: final-piece.jpg
 facts:
   role: "Every painting, and the final mixed-media piece."
   tools: "Acrylic, ink and collage."
-  outcome: "A large framed mixed-media piece, with paintings of the cinema’s interiors and projectors (2019)."
+  outcome: "A large framed mixed-media piece, developed from ink paintings of the cinema and an earlier mixed-media piece (2019)."
 blocks:
   - type: gallery
     section: finished
@@ -31,16 +31,6 @@ blocks:
         caption: "Framed"
   - type: gallery
     section: sketch-to-final
-    heading: "Paintings"
-    images:
-      - src: interiors.jpg
-        alt: "Six small paintings of cinema interiors: a gold foyer, red seats, a bar, a skull-lit screen, an EXIT sign and red stairs"
-        caption: "Cinema interiors"
-      - src: projector.jpg
-        alt: "Painting of an old film projector and reels in bright orange, yellow and blue"
-        caption: "Projector and reels"
-  - type: gallery
-    section: sketch-to-final
     heading: "The Final Piece, Stage by Stage"
     images:
       - src: stages.jpg
@@ -48,4 +38,14 @@ blocks:
         alt: "The Odyssey Cinema piece built up stage by stage: first the projectors, film reels and collage, then the woman with her arm raised, then the inked details and the finished piece"
         caption: "Seven stages, start to finish"
         emphasis: key
+  - type: gallery
+    section: sketch-to-final
+    heading: "Earlier Work"
+    images:
+      - src: interiors.jpg
+        alt: "Six small ink paintings of cinema interiors: a gold foyer, red seats, a bar, a skull-lit screen, an EXIT sign and red stairs"
+        caption: "Cinema interiors, ink"
+      - src: projector.jpg
+        alt: "Large mixed-media piece of an old film projector and reels in bright orange and yellow, with collaged prints in blue and green"
+        caption: "Projector and reels, mixed media"
 ---

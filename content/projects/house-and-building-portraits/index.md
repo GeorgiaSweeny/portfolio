@@ -92,6 +92,12 @@ blocks:
       - src: tudor-ink.jpg
         alt: 'The inked house with a first touch of green on the trees and garden'
         caption: 'First colour wash'
+      - src: tudor-at-the-desk.jpg
+        alt: 'The house painting in progress on a marble table, trees and hedges in green, beside a flat brush and an open watercolour palette'
+        caption: 'At the desk'
+      - src: tudor-timbers-and-brickwork.jpg
+        alt: 'The painting with its black timbers and pale brickwork filled in, the roof, door and sky still to paint'
+        caption: 'Timbers and brickwork'
       - src: tudor-house.jpg
         alt: The finished watercolour of the Tudor-style house
         caption: 'Finished portrait'
@@ -151,4 +157,16 @@ blocks:
       - src: lockdown-heroes-colour.jpg
         alt: 'The finished piece: the rainbow and the coloured panels of the school building in colour, photographed without the lettering beneath'
         caption: 'Finished piece (lettering cropped out of photo)'
+  - type: gallery
+    section: beyond-the-studio
+    heading: Finding Commissions
+    images:
+      - src: commissions-flyer.jpg
+        alt: 'Poster lettered Art Commissions in green brush script: digital, ink and watercolour paintings of house portraits, wedding venues and schools, with drawings of an ink pot, pens, a brush and a tablet'
+        caption: 'Poster I designed to find local commissions'
+        group: commissions-poster
+      - src: commissions-flyers-printed.jpg
+        alt: 'A fanned stack of the printed Art Commissions posters on a marble table'
+        caption: 'Printed and posted through doors locally'
+        group: commissions-poster
 ---
