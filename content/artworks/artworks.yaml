@@ -49,37 +49,16 @@
   image: sinbad-poster.jpg
   note: 'Poster for my house drama, One Thousand and One Arabian Nights, which I co-wrote and co-directed'
   alt: 'Poster with a red four-poster bed under gold constellations of a ship, a genie and a flying horse, titled Sinbad, with Mandeville’s One Thousand and One Arabian Nights beneath'
-- title: Station Triptych
+- title: South Bank Triptych
   medium: Acrylic and ink
   year: '2020'
-  image: station-triptych.jpg
-  note: 'A-level project on the 2020 lockdown: a world turned still and small, and the separation and isolation that came with it'
-  alt: 'Three painted panels of a station: a long platform in red and teal, a crowd at the ticket barriers under a turquoise sky, and figures against a red wash'
+  image: south-bank-triptych.jpg
+  note: 'From my South Bank project at school'
+  alt: 'Three painted panels with figures in black ink: two people walking between long rows of columns in red and blue, a couple beneath the London Eye against a turquoise sky, and two small groups under a sweep of red'
   stages:
-    - src: station-triptych-framed.jpg
+    - src: south-bank-triptych-framed.jpg
       alt: The three panels framed together in a grey frame
       caption: Framed
-    - src: station-ticket-barriers-colour.jpg
-      alt: 'Loose colour sketch of people passing through ticket barriers, washes of teal, orange and red above'
-      caption: 'Ticket barriers: colour sketch'
-    - src: station-ticket-barriers-ink.jpg
-      alt: 'Ink sketch of a crowd at the ticket barriers, the barrier gates in heavy black'
-      caption: 'Ticket barriers: ink sketch'
-    - src: station-crowd.jpg
-      alt: Busy charcoal sketch of a crowd moving through a station concourse
-      caption: Crowd sketch
-    - src: station-piano.jpg
-      alt: 'Ink sketch of people gathered round a public piano on a station concourse'
-      caption: Station piano
-    - src: station-platform-canopy.jpg
-      alt: 'Sketch of a platform under a curved glass canopy, with people waiting and walking'
-      caption: Platform canopy
-    - src: station-sketchbook-1.jpg
-      alt: 'Sketchbook page with handwritten notes beside a charcoal sketch of an underground entrance and passers-by'
-      caption: Sketchbook page
-    - src: station-sketchbook-2.jpg
-      alt: Sketchbook page with a pencil sketch of an empty platform and track, and handwritten notes beneath
-      caption: Sketchbook page
 - title: Grief
   medium: Digital (Procreate)
   year: '2022'

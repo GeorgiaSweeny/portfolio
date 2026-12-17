@@ -28,6 +28,7 @@ export default {
     pattinator: { "Patterns from One Shared Vocabulary": 350, "Development": 260 },
     "the-old-oak-tree": { "Every Spread": 400, "The Artwork, Without Text": 400, "Early Sketches": 400 },
     "the-abyss": { "Level Design": 300, "Development": 300 },
+    "station-drawings": { "St Albans City": 720 },
     "moroccan-lamp": { "Printing": 320, "Finishing and Assembly": 320 },
   },
   // Galleries shown as an even grid with this many images per row (fewer on phones), by project id and gallery heading.
