@@ -5,18 +5,18 @@ title: Personal Work
 description: "Paintings, drawings and design pieces by Georgia Sweeny, alongside smaller commissions."
 ---
 {%- set showPlaceholders = features.preview %}
+{%- set personalProjects = projects | inDiscipline("personal-work") %}
 <header class="page-head">
   <div class="wrap">
     <h1 class="cutout page-title">Personal Work</h1>
     <p class="lede">Paintings, drawings and design pieces, alongside smaller commissions.</p>
-    {%- if not artworks.length %}<p class="note">{% if showPlaceholders %}Placeholders show the layout until the photos, titles, media and sold list arrive.{% else %}Photos of my paintings and commissions are on their way.{% endif %}</p>{% endif %}
+    {%- if not artworks.length and not personalProjects.length %}<p class="note">{% if showPlaceholders %}Placeholders show the layout until the photos, titles, media and sold list arrive.{% else %}Photos of my paintings and commissions are on their way.{% endif %}</p>{% endif %}
   </div>
 </header>
 <main id="main" class="page-main">
   <div class="wrap">
     {#- Collections (Georgia, 17 Dec 2026): each is set up like a project, with its own page. Until the
         collections are published, the single artworks in content/artworks show here instead. #}
-    {%- set personalProjects = projects | inDiscipline("personal-work") %}
     {%- if personalProjects.length %}
     <h2 class="sr-only">Collections</h2>
     <div class="cards">
