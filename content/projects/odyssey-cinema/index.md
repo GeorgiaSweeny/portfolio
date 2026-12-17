@@ -41,15 +41,11 @@ blocks:
         caption: "Projector and reels"
   - type: gallery
     section: sketch-to-final
-    heading: "Making the Final Piece"
+    heading: "The Final Piece, Stage by Stage"
     images:
-      - src: progress-1.jpg
-        alt: "The piece taped to a wall early on"
-        caption: "Early on"
-      - src: progress-2.jpg
-        alt: "The piece taped to a wall part-way through"
-        caption: "Part-way through"
-      - src: progress-3.jpg
-        alt: "The piece taped to a wall nearly finished, with reference photos pinned below"
-        caption: "Nearly finished"
+      - src: stages.jpg
+        video: stages.mp4
+        alt: "The Odyssey Cinema piece built up stage by stage: first the projectors, film reels and collage, then the woman with her arm raised, then the inked details and the finished piece"
+        caption: "Four stages, start to finish"
+        emphasis: key
 ---

@@ -65,5 +65,5 @@ blocks:
     images:
       - src: green-dress.jpg
         alt: "Painting of a dark green dress on a dressmaker’s stand beside a bare tailor’s dummy, on a splashed green background"
-        caption: "Leaving gift for a teacher, watercolour and ink (2019)"
+        caption: "Leaving gift for a Mandeville teacher, watercolour and ink (2019)"
 ---
