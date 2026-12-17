@@ -14,6 +14,18 @@ description: "Paintings, drawings and design pieces by Georgia Sweeny, alongside
 </header>
 <main id="main" class="page-main">
   <div class="wrap">
+    {#- Collections (Georgia, 17 Dec 2026): each is set up like a project, with its own page. Until the
+        collections are published, the single artworks in content/artworks show here instead. #}
+    {%- set personalProjects = projects | inDiscipline("personal-work") %}
+    {%- if personalProjects.length %}
+    <h2 class="sr-only">Collections</h2>
+    <div class="cards">
+      {%- asyncEach p in personalProjects %}
+        {%- set flagship = false %}{%- set sizes = "(min-width: 1100px) 33vw, (min-width: 700px) 50vw, 100vw" %}
+        {% include "partials/card.njk" %}
+      {%- endeach %}
+    </div>
+    {%- else %}
     <h2 class="sr-only">Artworks</h2>
     {%- if artworks.length %}
     {#- Same-height rows, like project galleries (Georgia chose this over the even grid, 26 Nov). #}
@@ -38,12 +50,6 @@ description: "Paintings, drawings and design pieces by Georgia Sweeny, alongside
       {%- endfor %}
     </div>
     {%- endif %}
-    {%- set personalProjects = projects | inDiscipline("personal-work") %}
-    {%- if personalProjects.length %}
-    <div class="related">
-      <span class="note">Personal projects</span>
-      {%- for p in personalProjects %}<a class="pill" href="{{ p.url }}">{{ p.title }} →</a>{% endfor %}
-    </div>
     {%- endif %}
   </div>
 </main>

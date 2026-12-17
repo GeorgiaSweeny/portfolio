@@ -44,11 +44,14 @@ export default {
   // When a project opens with its card image but the card image is a card-only version, the image
   // to open the page with instead (a file in the same project folder).
   openingImages: {
+    "south-bank": "triptych.jpg",   // the card is the middle panel only
+    "mandeville-house-artwork": "diary-cover.jpg",   // the card is the tall cover widened to 4:3
     "the-old-oak-tree": "cover.jpg",   // the card is cover-card.jpg (the square cover widened to 4:3)
   },
   // Project cards crop the card image to 4:3 from the centre. Where the subject sits off-centre,
   // set where the crop centres (CSS object-position, x then y).
   cardFocus: {
+    "foundation-and-university-projects": "50% 88%",   // the figure on the hill, near the bottom
     "capturing-the-sun": "68% 50%",    // the Great Tree and the boy, right of centre
   },
   // YouTube videos shown as secondary clips (about half width, beside nothing).

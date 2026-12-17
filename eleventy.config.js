@@ -105,12 +105,17 @@ export default function (eleventyConfig) {
 
   // ---- projects -----------------------------------------------------------
   // Projects come from content/ as plain objects (src/_data/projects.js), not Eleventy collections.
+  // Collections filed only under Personal Work live on the Personal Work page, not in the main projects list.
+  const personalOnly = (p) => p.disciplines.every((d) => d === "personal-work");
   eleventyConfig.addFilter("inDiscipline", (projects, slug) =>
-    slug ? projects.filter((p) => p.disciplines.includes(slug)) : projects);
+    projects.filter((p) => (slug ? p.disciplines.includes(slug) : !personalOnly(p))));
   eleventyConfig.addFilter("disciplineLabels", (slugs) =>
     slugs.map((s) => disciplines.find((d) => d.slug === s)?.label ?? s).join(" · "));
   eleventyConfig.addFilter("projectBySlug", (projects, slug) => projects.find((p) => p.id === slug));
-  eleventyConfig.addFilter("neighbours", (projects, url) => {
+  eleventyConfig.addFilter("neighbours", (all, url) => {
+    // Previous and next stay within the same list: main projects, or Personal Work collections.
+    const here = all.find((p) => p.url === url);
+    const projects = all.filter((p) => personalOnly(p) === personalOnly(here));
     const i = projects.findIndex((p) => p.url === url);
     const n = projects.length;
     return { prev: projects[(i - 1 + n) % n], next: projects[(i + 1) % n] };
