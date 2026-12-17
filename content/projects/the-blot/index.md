@@ -147,6 +147,19 @@ blocks:
     section: set
     heading: Set, Props and Graphics
     images:
+      - src: room-model-blockout.jpg
+        alt: 'Grey 3D model of Karl’s room in Maya, cut open to show the sash window, radiator, built-in shelves and door, with simple blocks standing in for the desk, stool and guitar'
+        caption: 'The room I modelled, with boxed-out props standing in'
+        emphasis: key
+      - src: room-model-window-and-shelves.jpg
+        alt: 'Wireframe view of the room model: the sash window and radiator, shelves filled with books, packing boxes and the panelled door'
+        caption: 'My room model in wireframe, dressed with props made by the team'
+      - src: room-model-desk-corner.jpg
+        alt: 'Wireframe view of the opposite corner: the drawing desk, lamp and chair, packing boxes, a stool, a guitar and a mattress on the floor'
+        caption: 'The drawing desk corner; props by the team'
+      - src: room-model-plan.jpg
+        alt: 'Wireframe view of the whole room from above, with the window on the left, shelves and door at the top and the desk on the right'
+        caption: 'The room from above; props by the team'
       - src: window-set.jpg
         alt: 'Film still: the studio’s Bristol sash window set into a brick wall, the lit room visible behind'
         caption: 'Film still: I modelled the room (walls, windows, door, shelves); props and set dressing by the team'
